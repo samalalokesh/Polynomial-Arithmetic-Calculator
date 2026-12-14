@@ -27,34 +27,6 @@ The project supports:
 
 ![Block Diagram](images/block_diagram.png)
 
-### System Flow
-
-```mermaid
-flowchart TD
-    A([Start]) --> B[Main Function]
-    B --> C[Display Menu]
-    C --> D[Get User Choice]
-    D --> E[Read Polynomial Terms]
-    E --> F[Create Linked Lists]
-    F --> G{Select Operation}
-
-    G --> H[Addition]
-    G --> I[Subtraction]
-    G --> J[Multiplication]
-
-    H --> L[Result Linked List]
-    I --> L
-    J --> L
-
-    K --> M[Display Evaluated Result]
-    L --> N[Display Polynomial]
-    M --> O[Free Memory]
-    N --> O
-    O --> P{Continue?}
-    P -->|Yes| C
-    P -->|No| Q([Exit])
-```
-
 ## ⚙️ Technologies Used
 
 - Programming Language: C
