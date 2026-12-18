@@ -160,8 +160,6 @@ Exponent = E1 + E2
 
 The resulting terms are inserted into the result linked list. Terms having identical exponents are automatically combined.
 
-The final result is stored using double precision.
-
 ## 🧮 Sample Execution
 
 Consider two input polynomials:
@@ -203,7 +201,7 @@ Result:
 | subtractPolynomials() | Performs polynomial subtraction by substracting polynomial-2 with polynomial-1 |
 | multiplyPolynomials() | Performs polynomial multiplication by multiplying polynomial-2 with polynomial-1 |
 | displayPolynomial() | Displays the polynomials |
-| freeList() | Frees dynamically allocated memory |
+| free() | Frees dynamically allocated memory |
 
 ## ⭐ Advantages
 
