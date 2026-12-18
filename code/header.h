@@ -9,11 +9,11 @@ struct pol {
 };
 
 void insert(struct pol **head);
-void print(struct pol *head);
+void displayPolynomials(struct pol *head);
 void sort(struct pol *head);
 
-void add(struct pol **head1,struct pol **head2,struct pol **res);
-void sub(struct pol **head1,struct pol **head2,struct pol **res);
-void mul(struct pol **head1,struct pol **head2,struct pol **res);
+void addPolynomials(struct pol **head1,struct pol **head2,struct pol **res);
+void substractPolynomials(struct pol **head1,struct pol **head2,struct pol **res);
+void multiplyPolynomials(struct pol **head1,struct pol **head2,struct pol **res);
 
 void addDuplicates(struct pol *head);
