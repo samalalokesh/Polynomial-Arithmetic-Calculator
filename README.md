@@ -18,7 +18,8 @@ The project supports:
 
 - Implement polynomial representation using singly linked lists.
 - Perform dynamic memory allocation.
-- Insert terms in descending order of exponents.
+- Insert terms in random order of exponents.
+- sorting is performed on linked list in descending order.
 - Combine terms having the same exponent.
 - Perform arithmetic operations on two polynomials.
 - Implement modular programming using multiple C files.
@@ -109,12 +110,13 @@ Terms are maintained in descending order of exponents.
 
 ### 2. Ordered Insertion
 
-The `insertTerm()` function inserts terms in descending order of exponents.
+The insert() function inserts terms in end of list with random order of exponents.
 
 It handles:
 
 - Empty linked list.
 - Insertion at the end.
+- sorting takes place based on exponent in descending order.
 - Combining terms with identical exponents.
 - Ignoring zero-coefficient terms.
 
@@ -196,7 +198,7 @@ Result:
 
 | Function | Purpose |
 |---|---|
-| insertTerm() | Inserts a term in sorted order and combines like terms |
+| insert() | Inserts a terms in random order, then perform sorting  and combines like terms |
 | addPolynomials() | Performs polynomial addition |
 | subtractPolynomials() | Performs polynomial subtraction |
 | multiplyPolynomials() | Performs polynomial multiplication |
