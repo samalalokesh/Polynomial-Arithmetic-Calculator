@@ -199,9 +199,9 @@ Result:
 | Function | Purpose |
 |---|---|
 | insert() |  The insert function inserts polynomial terms into a linked list while maintaining descending order of exponents. If a term with an existing exponent is encountered, its coefficient is updated by adding the new coefficient. This ensures that the polynomial contains unique exponents and remains sorted after every insertion.    |
-| addPolynomials() | Performs polynomial addition by adding polynomial-1 with polynomial-2 and stores in resultant linked list|
-| subtractPolynomials() | Performs polynomial subtraction by substracting polynomial-1 with polynomial-2 and stores in resultant linked list|
-| multiplyPolynomials() | Performs polynomial multiplication |
+| addPolynomials() | Performs polynomial addition by adding polynomial-2 with polynomial-1 |
+| subtractPolynomials() | Performs polynomial subtraction by substracting polynomial-2 with polynomial-1 |
+| multiplyPolynomials() | Performs polynomial multiplication by multiplying polynomial-2 with polynomial-1 |
 | displayPolynomial() | Displays the polynomials |
 | freeList() | Frees dynamically allocated memory |
 
