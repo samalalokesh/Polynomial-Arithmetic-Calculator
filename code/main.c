@@ -20,13 +20,8 @@ int main(){
     scanf("%d",&choice);
     switch(choice){
         case 1:
-            sort(head1);
-            addDuplicates(head1);
             print(head1);
-            sort(head2);
-            addDuplicates(head2);
             print(head2);
-
             break;
         case 2:
             printf("Enter polynomia1:\n");
@@ -35,19 +30,19 @@ int main(){
             insert(&head2);
             break;
         case 3:
-            add(&head1,&head2,&res);
+            addPolynomials(&head1,&head2,&res);
             print(res);
             free(res);
             res = NULL;
             break;
         case 4:
-            sub(&head1, &head2, &res);
+            subtractPolynomials(&head1, &head2, &res);
             print(res);
             free(res);
             res = NULL;
             break;
         case 5:
-            mul(&head1, &head2, &res);
+            multiplyPolynomials(&head1, &head2, &res);
             print(res);
             free(res);
             res = NULL;
