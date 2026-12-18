@@ -48,10 +48,7 @@ int main(){
             res = NULL;
             break;
         case 6:
-            free (head1);
-            free (head2);
-            head1 = NULL;
-            head2 = NULL;
+            freeList(&head1,&head2);
             break;
         case 7:
             return 0;
