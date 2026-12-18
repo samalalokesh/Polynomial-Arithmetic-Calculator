@@ -1,6 +1,6 @@
 #include "header.h"
 
-void add(struct pol **head1,struct pol **head2,struct pol **res){
+void addPolynomials(struct pol **head1,struct pol **head2,struct pol **res){
     struct pol *p1 = *head1;
     struct pol *p2 = *head2;
     struct pol *new, *temp;
@@ -50,7 +50,7 @@ void add(struct pol **head1,struct pol **head2,struct pol **res){
     }
 }
 
-void sub(struct pol **head1, struct pol **head2, struct pol **res)
+void subtractPolynomials(struct pol **head1, struct pol **head2, struct pol **res)
 {
     struct pol *p1 = *head1;
     struct pol *p2 = *head2;
@@ -145,7 +145,7 @@ void sub(struct pol **head1, struct pol **head2, struct pol **res)
     }
 }
 
-void mul(struct pol **head1, struct pol **head2, struct pol **res)
+void multiplyPolynomials(struct pol **head1, struct pol **head2, struct pol **res)
 {
     struct pol *p1, *p2, *new, *temp, *prev;
 
