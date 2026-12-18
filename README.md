@@ -117,7 +117,7 @@ It handles:
 - Empty linked list.
 - Insertion at the end.
 - sorting takes place based on exponent in descending order.
-- Combining terms with identical exponents.
+- Combining coefficient terms with identical exponents.
 - Ignoring zero-coefficient terms.
 
 Example:
@@ -198,11 +198,11 @@ Result:
 
 | Function | Purpose |
 |---|---|
-| insert() | Inserts a terms in random order, then perform sorting  and combines like terms |
-| addPolynomials() | Performs polynomial addition |
-| subtractPolynomials() | Performs polynomial subtraction |
+| insert() |  The insert function inserts polynomial terms into a linked list while maintaining descending order of exponents. If a term with an existing exponent is encountered, its coefficient is updated by adding the new coefficient. This ensures that the polynomial contains unique exponents and remains sorted after every insertion.    |
+| addPolynomials() | Performs polynomial addition by adding polynomial-1 with polynomial-2 and stores in resultant linked list|
+| subtractPolynomials() | Performs polynomial subtraction by substracting polynomial-1 with polynomial-2 and stores in resultant linked list|
 | multiplyPolynomials() | Performs polynomial multiplication |
-| displayPolynomial() | Displays the polynomial |
+| displayPolynomial() | Displays the polynomials |
 | freeList() | Frees dynamically allocated memory |
 
 ## ⭐ Advantages
