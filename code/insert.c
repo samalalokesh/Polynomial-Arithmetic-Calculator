@@ -24,5 +24,6 @@ void insert(struct pol **head){
         scanf("%d",&ex);
 
     }while(ex==1);
-
+    sort(*head);
+    addDuplicates(*head);
 }
