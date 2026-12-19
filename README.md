@@ -50,6 +50,7 @@ Polynomial-Arithmetic-Calculator/
 ├── sort.c
 ├── add_coefficient.c
 ├── cal.c
+├── free list.c
 ├── header.h
 ├── makefile
 │
