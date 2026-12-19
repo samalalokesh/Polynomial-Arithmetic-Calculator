@@ -19,8 +19,8 @@ The project supports:
 - Implement polynomial representation using singly linked lists.
 - Perform dynamic memory allocation.
 - Insert terms in random order of exponents.
-- sorting is performed on linked list in descending order.
-- Combine terms having the same exponent.
+- sorting is performed on linked list in descending order based on exponent.
+- Combine coefficients terms having the same exponent.
 - Perform arithmetic operations on two polynomials.
 - Implement modular programming using multiple C files.
 
